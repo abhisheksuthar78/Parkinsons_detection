@@ -1,0 +1,16 @@
+# These libraries are necessary for the main application's functionality and do not include the libraries required to run the Python notebooks.
+
+numpy==1.24.3
+pandas==2.0.1
+streamlit==1.26.0
+streamlit-option-menu==0.3.12
+joblib
+opencv-python==4.7.0.72
+python-dateutil 
+python-json-logger
+openpyxl 
+python-multipart==0.0.6
+python-vlc==3.0.18121
+scikit-image==0.22.0
+scikit-learn==1.2.2
+seaborn
