@@ -1,1 +1,1 @@
-# Parkinsons_detection
+# Parkinsons Detection
